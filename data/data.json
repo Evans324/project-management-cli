@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "name": "Alex",
+      "email": "alex@example.com",
+      "created_at": "2026-12-20T00:04:37"
+    },
+    {
+      "name": "Sam",
+      "email": "sam@example.com",
+      "created_at": "2026-12-20T00:04:37"
+    },
+    {
+      "name": "Priya",
+      "email": null,
+      "created_at": "2026-12-20T00:04:37"
+    }
+  ],
+  "projects": [
+    {
+      "title": "CLI Tool",
+      "owner": "Alex",
+      "description": "Command-line project tracker",
+      "created_at": "2026-12-20T00:04:37",
+      "tasks": [
+        {
+          "title": "Implement add-task",
+          "done": true,
+          "due": "2026-12-31",
+          "completed_at": "2026-12-20T00:04:39",
+          "created_at": "2026-12-20T00:04:38",
+          "contributors": [
+            "Alex",
+            "Sam"
+          ]
+        },
+        {
+          "title": "Write unit tests",
+          "done": false,
+          "due": "2027-01-15",
+          "completed_at": null,
+          "created_at": "2026-12-20T00:04:38",
+          "contributors": [
+            "Priya"
+          ]
+        },
+        {
+          "title": "Write README",
+          "done": false,
+          "due": "2026-01-10",
+          "completed_at": null,
+          "created_at": "2026-12-20T00:04:38",
+          "contributors": []
+        }
+      ]
+    },
+    {
+      "title": "Portfolio Site",
+      "owner": "Alex",
+      "description": "React portfolio platform",
+      "created_at": "2026-12-20T00:04:37",
+      "tasks": [
+        {
+          "title": "Add search bar",
+          "done": true,
+          "due": null,
+          "completed_at": "2026-12-20T00:04:39",
+          "created_at": "2026-12-20T00:04:38",
+          "contributors": [
+            "Alex"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Pipeline",
+      "owner": "Sam",
+      "description": "Nightly report generator",
+      "created_at": "2026-12-20T00:04:38",
+      "tasks": [
+        {
+          "title": "Set up cron job",
+          "done": false,
+          "due": "2027-02-01",
+          "completed_at": null,
+          "created_at": "2026-12-20T00:04:38",
+          "contributors": [
+            "Sam"
+          ]
+        }
+      ]
+    }
+  ]
+}
